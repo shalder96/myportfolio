@@ -1,0 +1,21 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // ✅ Allow reading only the resume file visibility (optional)
+    // Deny all reads by default for privacy
+    match /{document=**} {
+      allow read: if false;
+    }
+
+    // ✅ Allow adding new entries only to 'resume_views' collection
+    match /resume_views/{docId} {
+      allow create: if request.resource.data.keys().hasAll(['email', 'timestamp'])
+                    && request.time == request.resource.data.timestamp
+                    && request.resource.data.email is string
+                    && request.resource.data.email.size() > 5
+                    && request.auth == null;  // public write without login
+    }
+  }
+}
