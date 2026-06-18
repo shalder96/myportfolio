@@ -2,6 +2,7 @@ import { useTypewriter, Cursor } from "react-simple-typewriter";
 import CountUp from "react-countup";
 import Lottie from "lottie-react";
 import { motion } from "framer-motion";
+import LightRays from "../backgrounds/Lightrays"
 import Section from "../common/Section";
 import HiAvatar from "../../assets/animations/lottie/Hi_avatar.json";
 import { typeWriterWords } from "../../data/homeData";
@@ -20,8 +21,29 @@ const Hero = () => {
   const experience = new Date().getFullYear() - personalInfo.startYear;
 
   return (
-    <Section id="home" className="flex items-center md:pt-24 min-h-[calc(100vh-80px)]">
-      <div className="flex flex-col-reverse items-center justify-center gap-6 md:flex-row md:justify-between">
+    <Section
+      id="home"
+      className="relative overflow-hidden flex items-center md:pt-24 min-h-screen"
+    >
+      {/* Background  */}
+      <div className="absolute inset-0 -z-10 overflow-hidden">
+        <LightRays
+          raysOrigin="top-center"
+          raysColor="#ffffff"
+          raysSpeed={1}
+          lightSpread={0.5}
+          rayLength={3}
+          followMouse={true}
+          mouseInfluence={0.1}
+          noiseAmount={0}
+          distortion={0}
+          className="custom-rays"
+          pulsating={false}
+          fadeDistance={1}
+          saturation={1}
+        />
+      </div>
+      <div className="relative flex flex-col-reverse items-center justify-center gap-6 md:flex-row md:justify-between">
         <div className="flex flex-col w-full max-w-md gap-4 p-4 md:max-w-[60%] ">
           <h2 className="text-2xl font-semibold text-gray-300 md:text-5xl">
             Welcome to my
