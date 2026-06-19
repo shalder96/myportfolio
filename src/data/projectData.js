@@ -6,10 +6,10 @@ export const projectData = [
     featured: true,
     image: "./projectImages/tutor.png",
     tech: ["React", "Tailwind"],
-    live: "ABSS",
-    sourceCode: "Hello",
+    live: "https://sunshine-findmytutor-app.netlify.app",
+    sourceCode: "#",
     description:
-      "A sleek portfolio website to showcase my skills and projects. Built with React, Material UI, and TailwindCSS.",
+      "HomeTutorFind is a modern tutor discovery platform that bridges the gap between students, parents, and qualified tutors. The application enables users to browse tutor profiles, explore subject expertise, compare qualifications, and connect with suitable home or online tutors based on their learning needs.",
   },
   {
     id: 2,
@@ -18,7 +18,7 @@ export const projectData = [
     featured: true,
     image: "./projectImages/greenest.png",
     tech: ["React", "Material-UI", "JavaScript", "CSS", "TailwindCSS"],
-    live: "https://sunshine-greenest.netlify.app/",
+    live: "https://sunshine-greenest.netlify.app",
     sourceCode: "https://github.com/shalder96/sunshine-GreenNest",
     description:
       "Introducing GreeNest - a modern web app focused on sustainability and eco-friendly living. Greenest is designed to help users track their environmental impact and make greener choices daily.",
@@ -38,9 +38,9 @@ export const projectData = [
       "Material UI",
       "ContextAPI",
     ],
-    live: "https://sunshines-snapcartgreen.netlify.app/",
+    live: "https://sunshines-snapcartgreen.netlify.app",
     sourceCode:
-      "https://github.com/shalder96/sunshines-snapcartGreen/tree/main/website-2/snapcartUI",
+      "https://github.com/shalder96/sunshines-snapcartGreen",
     description:
       "SnapCart Green is a sleek, eco-inspired eCommerce web application built using React.js and Material UI, focused on delivering a smooth and modern online shopping experience. The goal: create a shopping experience that feels fresh, minimal, and eco-conscious.The goal: create a shopping experience that feels fresh, minimal, and eco-conscious.",
   },
@@ -51,8 +51,8 @@ export const projectData = [
     featured: false,
     tech: ["HTML", "CSS", "API", "TailwindCSS", "JavaScript"],
     image: "./projectImages/weatherapp.png",
-    live: "https://sunshines-basic-weather-app.netlify.app/",
-    sourceCode: "https://github.com/shalder96/Weather-App/",
+    live: "https://sunshines-basic-weather-app.netlify.app",
+    sourceCode: "https://github.com/shalder96/Weather-App",
     description:
       "This is a modern, responsive Weather App built with HTML, TailwindCSS, and JavaScript. Users can enter any city name and get real-time weather updates fetched from a public API. The app features a clean UI with blurred background effects, smooth transitions, and interactive search functionality. It’s perfect for demonstrating how to work with APIs, DOM manipulation, and responsive design.",
   },
@@ -63,7 +63,7 @@ export const projectData = [
     featured: false,
     tech: ["HTML", "CSS", "JavaScript"],
     image: "./projectImages/simpleCalc.png",
-    live: "https://sunshines-simple-calculator.netlify.app/",
+    live: "https://sunshines-simple-calculator.netlify.app",
     sourceCode: "https://github.com/shalder96/sunshine-s-simple-calculator",
     description:
       "This is a basic calculator built using HTML, CSS, and JavaScript that performs standard arithmetic operations like addition, subtraction, multiplication, and division. The project features a clean and responsive user interface with buttons for digits and operators, making it easy and intuitive to use.",
@@ -75,7 +75,7 @@ export const projectData = [
     featured: false,
     tech: ["HTML", "CSS", "JavaScript"],
     image: "./projectImages/rockpaperscissor.png",
-    live: "https://sunshines-rock-paper-scissors-game.netlify.app/",
+    live: "https://sunshines-rock-paper-scissors-game.netlify.app",
     sourceCode: "https://github.com/shalder96/Rock-Paper-Scissor-game",
     description:
       "This is a fun and interactive Rock-Paper-Scissors game built using HTML, CSS, and JavaScript. Users can play against the computer, with the game randomly selecting its moves while the player makes their choice. The app instantly determines the winner and keeps track of scores, providing a smooth and engaging user experience.",
@@ -87,7 +87,7 @@ export const projectData = [
     featured: false,
     tech: ["HTML", "CSS", "TailwindCSS", "JavaScript"],
     image: "/projectImages/todolist.png",
-    live: "https://sunshine-to-do-list.netlify.app/",
+    live: "https://sunshine-to-do-list.netlify.app",
     sourceCode: "https://github.com/shalder96/To-Do-List-App",
     description:
       "A simple and responsive To-Do List application built using HTML, CSS, JavaScript, and Tailwind CSS. It allows users to add, edit, mark as complete, and delete tasks effortlessly. The clean UI built with Tailwind ensures a smooth and minimal user experience. Perfect for tracking daily goals and boosting productivity.",
@@ -99,7 +99,7 @@ export const projectData = [
     featured: false,
     tech: ["HTML", "CSS", "MUI", "React"],
     image: "./projectImages/dashboard.png",
-    live: "https://sunshine-dashboard.netlify.app/",
+    live: "https://sunshine-dashboard.netlify.app",
     sourceCode: "https://github.com/shalder96/react-Dashboard-project",
     description:
       "Built a sleek, responsive React Dashboard featuring interactive stat boxes, progress circles, and dynamic charts. Perfect for visualizing key metrics in real-time with a clean, modern UI.",
@@ -111,7 +111,7 @@ export const projectData = [
     featured: false,
     tech: ["HTML", "CSS", "TailwindCSS", "JavaScript"],
     image: "./projectImages/bmicalc.png",
-    live: "https://sunshines-bmi-calculator.netlify.app/",
+    live: "https://sunshines-bmi-calculator.netlify.app",
     sourceCode: "https://github.com/shalder96/BMI-Calculator",
     description:
       "BMI Calculator — A simple and responsive web app built using HTML, CSS, JavaScript, and Tailwind CSS that helps users calculate their Body Mass Index instantly. It takes height and weight as input, displays the BMI result, and shows the health category (Underweight, Normal, Overweight, or Obese) with a clean, modern UI.",
@@ -123,7 +123,7 @@ export const projectData = [
     featured: false,
     tech: ["HTML", "CSS", "TailwindCSS", "JavaScript"],
     image: "./projectImages/agecalc.png",
-    live: "https://sunshines-age-calculator.netlify.app/",
+    live: "https://sunshines-age-calculator.netlify.app",
     sourceCode: "https://github.com/shalder96/ageCalculatorProject",
     description:
       "Age Calculator App – A simple and responsive web app built using HTML, CSS, JavaScript, and Tailwind CSS. It allows users to quickly calculate their exact age in years, months, and days by entering their birth date. The UI is clean and minimal with Tailwind styling, and the JavaScript logic ensures accurate real-time results with smooth user experience.",
@@ -135,7 +135,7 @@ export const projectData = [
     featured: false,
     tech: ["HTML"],
     image: "./projectImages/digitalclock.png",
-    live: "https://digitalclock-new.netlify.app/",
+    live: "https://digitalclock-new.netlify.app",
     sourceCode: "https://github.com/shalder96/Digital-Clock",
     description:
       "Digital Clock App — A simple yet elegant digital clock built using HTML, CSS, and JavaScript, styled with Tailwind CSS for a clean, modern look. It displays the current time in real-time with smooth updates every second. Perfect mini project to practice DOM manipulation and responsive UI design!",
@@ -147,7 +147,7 @@ export const projectData = [
     featured: false,
     tech: ["HTML", "CSS", "TailwindCSS", "JavaScript"],
     image: "./projectImages/quizapp.png",
-    live: "https://sunshine-quiz-app.netlify.app/",
+    live: "https://sunshine-quiz-app.netlify.app",
     sourceCode: "https://github.com/shalder96/QuizAppProject",
     description:
       "Quizzy - is an interactive quiz app built using HTML, CSS, JavaScript, and Tailwind CSS. It lets users test their knowledge through multiple-choice questions, provides instant feedback, and shows the final score at the end. The app features a clean, responsive UI with smooth transitions and color highlights for right and wrong answers — making learning both fun and visually engaging.",
@@ -171,8 +171,8 @@ export const projectData = [
     featured: true,
     tech: ["React", "JavaScript", "HTML", "TailwindCSS", "MUI"],
     image: "./projectImages/edulms.png",
-    live: "https://sunshine-edulms.netlify.app/",
-    sourceCode: "https://github.com/shalder96/EduLms",
+    live: "https://sunshine-edulms.netlify.app",
+    sourceCode: "https://github.com/shalder96/sunshine-EduLms-Frontend",
     description:
       "EduLMS is a modern and interactive Learning Management System built to simplify online education. It allows students to access courses, watch videos, take quizzes, and track their progress—all in one place. With a clean interface, dynamic course content, and responsive design, EduLMS brings an engaging and seamless learning experience for both students and instructors.",
   },
@@ -183,7 +183,7 @@ export const projectData = [
     featured: false,
     tech: ["React", "JavaScript", "HTML", "TailwindCSS", "MUI"],
     image: "./projectImages/educraft.png",
-    live: "https://sunshine-educraft.netlify.app/",
+    live: "https://sunshine-educraft.netlify.app",
     sourceCode: "https://github.com/shalder96/sunshine-educraft",
     description:
       "EduCraft is a creative online learning platform designed to make education smarter and more accessible. It offers expertly crafted courses, lifetime access, and an easy-to-navigate interface for learners of all levels. With EduCraft, students can explore diverse topics, learn at their own pace, and gain skills that truly matter in today’s digital world.",
