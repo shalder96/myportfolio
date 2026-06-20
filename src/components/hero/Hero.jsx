@@ -2,7 +2,7 @@ import { useTypewriter, Cursor } from "react-simple-typewriter";
 import CountUp from "react-countup";
 import Lottie from "lottie-react";
 import { motion } from "framer-motion";
-import LightRays from "../backgrounds/Lightrays"
+import LightRays from "../backgrounds/LightRays"
 import Section from "../common/Section";
 import HiAvatar from "../../assets/animations/lottie/Hi_avatar.json";
 import { typeWriterWords } from "../../data/homeData";
