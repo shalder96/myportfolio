@@ -38,7 +38,7 @@ export const projectData = [
       "Material UI",
       "ContextAPI",
     ],
-    live: "https://sunshines-snapcartgreen.netlify.app",
+    live: "https://sunshine-snapcartgreen.netlify.app",
     sourceCode:
       "https://github.com/shalder96/sunshines-snapcartGreen",
     description:
